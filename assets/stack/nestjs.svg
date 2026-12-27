@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>NestJS</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <path fill="#f33160" d="M26 2q8 2 6 9c8 2 13 10 12 19-3 9-10 15-22 15 8-3 12-10 12-16-3 8-9 12-17 10l-4-4q9 4 12-6-5 4-11 1l-4-5-4 1-4-6 8-5 3-6 9-1-1-5 6 6q3-2-1-7Z"/>
+    <path fill="#081528" d="m13 17 6-2-3 4zm10-5q9-2 13 8-5-6-13-8ZM6 21l6 2-4 1Z"/>
+  </g>
+</svg>

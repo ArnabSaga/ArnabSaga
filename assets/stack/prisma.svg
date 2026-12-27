@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>Prisma</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <path fill="#f4fffc" fill-rule="evenodd" d="M26 2 44 37 15 46 4 31Zm0 9L17 41l22-7Z"/>
+  </g>
+</svg>

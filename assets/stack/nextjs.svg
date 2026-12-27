@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>Next.js</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <circle cx="24" cy="24" r="21" fill="#f7fafc"/>
+    <path fill="#081424" d="M14 34V14h4l21 25-3 3-18-22v14zm16-20h4v16l-4-5z"/>
+  </g>
+</svg>

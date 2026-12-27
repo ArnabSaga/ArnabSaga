@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>Docker</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <g fill="#35adff">
+      <path d="M1 25h32q3 0 5-2-3-5-1-9 5 2 6 6l5 1q-1 5-8 5c-6 17-35 22-39-1Z"/>
+      <path d="M4 18h6v5H4zm7 0h6v5h-6zm7 0h6v5h-6zm7 0h6v5h-6zm-14-6h6v5h-6zm7 0h6v5h-6zm7 0h6v5h-6zm-7-6h6v5h-6z"/>
+    </g>
+    <circle cx="11" cy="30" r="1.7" fill="#092039"/>
+  </g>
+</svg>

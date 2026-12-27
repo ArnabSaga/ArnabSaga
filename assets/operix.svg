@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="194" viewBox="0 0 320 194">
+  <title>Operix</title>
+  <defs>
+    <radialGradient id="sky" cx=".52" cy=".65" r=".66">
+      <stop stop-color="#7ecbff" stop-opacity=".36"/><stop offset="1" stop-color="#051325" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse" patternTransform="skewX(-25)">
+      <path d="M25 0H0V25" fill="none" stroke="#7ecbff" stroke-opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><path d="M16 0H320V178L304 194H0V16Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="320" height="194" fill="#071329"/>
+    <rect width="320" height="145" fill="url(#sky)"/>
+    <rect width="320" height="145" fill="url(#grid)"/>
+    <path d="M0 0H73L51 32H0Z" fill="#7ecbff"/>
+    <path d="M79 0h6L63 32h-6zm12 0h3L72 32h-3z" fill="#7ecbff"/>
+    <text x="20" y="24" fill="#041329" font-family="monospace" font-weight="bold" font-style="italic" font-size="22">01</text>
+    <g stroke="#84daff" fill="none" stroke-width="2" opacity=".78">
+      <path d="M0 78h55l21 21h45M0 59h63l25 25h39M319 78h-59l-22 22h-22m104-60h-46l-13 13h-35m85 61h-37l-16-16"/>
+      <circle cx="12" cy="59" r="5"/><circle cx="245" cy="85" r="5"/><circle cx="252" cy="118" r="4"/><circle cx="65" cy="110" r="5"/>
+    </g>
+    <g stroke="#051329" stroke-width="3" stroke-linejoin="round">
+      <path d="M89 91l71-28 71 28v10l-71 32-71-32Z" fill="#1a549e"/>
+      <path d="M89 91l71-28 71 28-71 31Z" fill="#54bdfa"/>
+      <path d="M89 66l71-28 71 28v10l-71 32-71-32Z" fill="#2552b0"/>
+      <path d="M89 66l71-28 71 28-71 31Z" fill="#88cdff"/>
+      <path d="M89 41l71-28 71 28v10l-71 32-71-32Z" fill="#3c8add"/>
+      <path d="M89 41l71-28 71 28-71 31Z" fill="#d6f7ff"/>
+      <path fill="#143f86" stroke="none" d="M128 41l12-5 12 5 22-10 13 5-35 16Z"/>
+      <path d="M206 56l17-7m-17 32 17-7m-17 32 17-7" stroke="#c7faff" stroke-dasharray="4 3"/>
+    </g>
+    <path fill="#061024" d="M0 139H320V194H0Z"/>
+    <path fill="#7ecbff" d="M0 139h320v2H0z"/>
+    <text x="17" y="181" font-weight="900" font-style="italic" font-size="39" font-family="Arial, sans-serif" fill="#fffbed">Operix</text>
+    <path d="M274 176l21-21m-20 0h20v20" stroke="#7ecbff" fill="none" stroke-width="5"/>
+  </g>
+</svg>

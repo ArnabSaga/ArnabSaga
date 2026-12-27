@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>TanStack Query</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <circle cx="24" cy="24" r="21" fill="#ffce49"/>
+    <path fill="#ff7450" d="M3 25h42a21 21 0 0 1-42 0Z"/>
+    <path fill="#33d4ee" d="M5 33q7-5 14-1t12 0q7-5 12 0a21 21 0 0 1-38 1Z"/>
+    <path fill="#112235" d="M17 35q1-10 9-18c-6 1-9 4-13 9q-2-9 8-11-4-3-11-1 6-7 14-3-1-5-5-7 7 0 9 8 7-6 13 1-7-1-10 2 8 1 8 9-4-4-9-5 3 5-1 10-1-6-3-8-5 9-3 15Z"/>
+    <path d="M10 37q6-5 14-1t15-1" stroke="#eaffff" stroke-width="2" fill="none"/>
+  </g>
+</svg>

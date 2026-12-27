@@ -1,12 +1,7 @@
-name: Generate Snake
+name: Generate legacy contribution snake
 
 on:
-  schedule:
-    - cron: '0 */12 * * *'
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 permissions:
   contents: write

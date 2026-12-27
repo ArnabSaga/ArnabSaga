@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="160" viewBox="0 0 1000 160">
+  <title>Midnight Run — Stage clear!</title>
+  <defs>
+    <style>
+      @keyframes spin { to { transform: rotate(360deg) } }
+      @keyframes pass { to { transform: translateX(-180px) } }
+      @media (prefers-reduced-motion: no-preference) {
+        .rims { animation: spin 1s linear infinite }
+        .stripe { animation: pass .8s linear infinite }
+      }
+    </style>
+    <pattern id="checks" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="skewX(-22)">
+      <path fill="#0e3448" d="M0 0h20v20H0zm20 20h20v20H20Z"/>
+    </pattern>
+    <pattern id="streaks" width="180" height="140" patternUnits="userSpaceOnUse">
+      <path d="M0 30h50m20 16h96M3 93h37m23-10h63m-65 55h55" fill="none" stroke="#29bdbc" stroke-width="3"/>
+    </pattern>
+    <linearGradient id="glass" x2=".4" y2="1">
+      <stop stop-color="#227094"/><stop offset="1" stop-color="#06132b"/>
+    </linearGradient>
+    <g id="wheel">
+      <circle r="26" fill="#020917"/>
+      <circle r="18" fill="#0c2035" stroke="#b4e3e8" stroke-width="3"/>
+      <path class="rims" d="M0-16V16M-16 0H16M-11-11l22 22M-11 11l22-22" stroke="#578098" stroke-width="4"/>
+      <circle r="6" fill="#24f4bf"/>
+    </g>
+  </defs>
+  <rect width="1000" height="160" rx="12" fill="#06162b"/>
+  <path d="M15 0H567l-76 160H0V15Z" fill="url(#checks)"/>
+  <path fill="#27f6c8" d="M47 22h200l-8 11H39zm210 0h16l-8 11h-16zm25 0h7l-8 11h-7Z"/>
+  <text x="29" y="105" font-family="Arial, sans-serif" font-weight="900" font-size="66" font-style="italic" textLength="462" lengthAdjust="spacingAndGlyphs" fill="#fffbed">STAGE CLEAR</text>
+  <path d="M260 123h220l-7 11H253zm-26 0h16l-7 11h-16zm-16 0h7l-7 11h-7Z" fill="#25f4c9"/>
+  <svg x="525" width="475" height="160">
+    <path class="stripe" d="M0 0h655v160H0Z" fill="url(#streaks)"/>
+    <path d="M0 81h102L0 86Z" fill="#ff504c"/>
+    <path d="M39 128h436" stroke="#b0ffef" stroke-width="2"/>
+    <g stroke="#020917" stroke-width="4" stroke-linejoin="round">
+      <path fill="#fcf9ee" d="M78 73l68-9 57-28q15-6 69-1l60 29 74 12 17 19-1 22H96L78 100Z"/>
+      <path fill="url(#glass)" d="M161 69l47-27q28-5 61 0l49 24Z"/>
+      <path fill="#e7f6fb" d="M88 73l-8-28H66V35h64v10h-29l6 26Z"/>
+      <path fill="#1af3c1" stroke="none" d="M171 115l56-40h34l-55 40zm50 0 56-40h14l-56 40z"/>
+      <path d="M225 40l-8 28m-23 9h17M99 108h19m57 3h151m74-28 19 10m-319 24h330" fill="none"/>
+      <path d="M75 77h34v12H77Z" fill="#ff453e"/>
+      <path d="M379 81h26l11 13h-24Z" fill="#fff9d5"/>
+    </g>
+    <use xlink:href="#wheel" x="147" y="102"/>
+    <use xlink:href="#wheel" x="355" y="102"/>
+  </svg>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>Node.js</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <path d="M24 3 42 13v22L24 45 6 35V13Z" fill="none" stroke="#82d663" stroke-width="3.5" stroke-linejoin="round"/>
+    <path d="M19 16v15c0 6-5 6-9 3m24-13c0-5-10-5-10-1 0 5 11 2 11 8 0 5-12 5-12 0" stroke="#82d663" fill="none" stroke-width="3.1"/>
+  </g>
+</svg>

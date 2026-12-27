@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="42" viewBox="0 0 148 42">
+  <title>LinkedIn</title>
+  <path d="M10 1H147V31L137 41H1V10Z" fill="#091629" stroke="#375375"/>
+  <g transform="translate(21 9)" color="#2af6c6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M5 9v10m5-10v10m0-6a4.5 4.5 0 0 1 9 0v6" stroke-width="3.5"/><circle cx="5" cy="4" r="2" fill="currentColor" stroke="none"/>
+    <text x="33" y="18" stroke="none" fill="#f8f8ed" font-family="Arial, sans-serif" font-weight="bold" font-size="17">LinkedIn</text>
+  </g>
+</svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="360" viewBox="0 0 1000 360">
+  <title>Midnight Run — Harbor Circuit</title>
+  <desc>The white ghost races clockwise from the checkered line through the mint docks, blue hairpin and coral harbor straight. A 60-second lap plays at five times speed.</desc>
+  <defs>
+    <style>
+      /* S1 ends at 21.50 s, S2 at 38.40 s. Distances follow the three centerlines. */
+      @keyframes lap {
+        0% { offset-distance: 0% }
+        35.8333% { offset-distance: 27.7015% }
+        64% { offset-distance: 58.4949% }
+        100% { offset-distance: 100% }
+      }
+      @supports (offset-path: path("M0 0H10")) {
+        #ghost {
+          transform: none;
+          offset-path: path("M151 60 H365 Q395 60 421 82 L474 124 Q493 140 520 140 H571 C635 140 622 51 690 51 H858 C950 51 957 183 870 183 H784 Q722 183 722 245 V250 Q722 310 662 310 H432 Q405 310 387 287 L344 234 Q328 214 302 214 H256 C210 214 203 280 144 280 C90 280 68 245 68 190 V131 Q68 60 138 60 H151");
+          offset-anchor: 0px 0px;
+          offset-rotate: auto;
+        }
+        @media (prefers-reduced-motion: no-preference) {
+          #ghost { animation: lap 12s linear infinite }
+        }
+      }
+    </style>
+    <pattern id="blocks" width="136" height="92" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <rect width="136" height="92" fill="#071326"/>
+      <path d="M0 0h136v92H0Z" fill="none" stroke="#173047" stroke-width="5"/>
+      <path fill="#10273d" stroke="#1b3a52" stroke-width="2" d="M9 9h51v47H9zm0 55h51v19H9zm60-55h57v23H69zm0 31h33v43H69zm41 0h16v43h-16Z"/>
+      <path fill="#081d31" d="M16 17h16v21H16zm60 30h19v11H76z"/>
+      <path d="M14 54h40m43-43h18m-45 60h20" stroke="#286282" stroke-width="2.5" stroke-dasharray="5 5"/>
+    </pattern>
+    <pattern id="water" width="70" height="36" patternUnits="userSpaceOnUse">
+      <rect width="70" height="36" fill="#062339"/>
+      <path d="M5 8h25m12 18h12m-42-7h6M55 5h9" stroke="#14506b" stroke-width="2"/>
+    </pattern>
+    <pattern id="flag" width="16" height="16" patternUnits="userSpaceOnUse" x="139" y="36">
+      <rect width="16" height="16" fill="#f7fcf9"/>
+      <path d="M0 0h8v8H0zm8 8h8v8H8Z" fill="#061327"/>
+    </pattern>
+    <path id="s1" d="M151 60 H365 Q395 60 421 82 L474 124 Q493 140 520 140 H571 C635 140 622 51 690 51"/>
+    <path id="s2" d="M690 51 H858 C950 51 957 183 870 183 H784 Q722 183 722 245 V250 Q722 310 662 310"/>
+    <path id="s3" d="M662 310 H432 Q405 310 387 287 L344 234 Q328 214 302 214 H256 C210 214 203 280 144 280 C90 280 68 245 68 190 V131 Q68 60 138 60 H151"/>
+    <g id="circuit">
+      <use xlink:href="#s1"/><use xlink:href="#s2"/><use xlink:href="#s3"/>
+    </g>
+    <path id="arrows" d="M-13-9l9 9-9 9M2-9l9 9-9 9" stroke-width="5" fill="none"/>
+    <clipPath id="screen"><rect width="1000" height="360" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="1000" height="360" fill="url(#blocks)"/>
+    <path d="M214 360V238l45-45h113l24 25h245l54 41h305v101Z" fill="url(#water)" stroke="#27526b" stroke-width="5"/>
+    <path d="M758 252v39h20v-39m30 0v65h20v-65m30 0v43h20v-43m30 0v59h20v-59" fill="#123048" stroke="#296580" stroke-width="3"/>
+    <path stroke="#ff956e" stroke-width="5" d="M763 286h10m40 26h10m40-22h10m40 16h10"/>
+    <g fill="none" stroke-linejoin="round">
+      <use xlink:href="#circuit" stroke="#030916" stroke-width="64"/>
+      <use xlink:href="#s1" stroke="#24f5c6" stroke-width="49"/>
+      <use xlink:href="#s2" stroke="#76caff" stroke-width="49"/>
+      <use xlink:href="#s3" stroke="#ff8469" stroke-width="49"/>
+      <use xlink:href="#circuit" stroke="#102135" stroke-width="39"/>
+      <use xlink:href="#circuit" stroke="#5b7892" stroke-width="2" stroke-dasharray="10 12"/>
+      <path d="M151 34v52" stroke="url(#flag)" stroke-width="24"/>
+      <path d="M690 27v48M662 286v48" stroke="#dcecff" stroke-width="5"/>
+      <use xlink:href="#arrows" transform="translate(317 60)" stroke="#24f5c6"/>
+      <use xlink:href="#arrows" transform="translate(811 51)" stroke="#76caff"/>
+      <use xlink:href="#arrows" transform="translate(522 310) rotate(180)" stroke="#ff8469"/>
+      <use xlink:href="#arrows" transform="translate(68 168) rotate(-90)" stroke="#ff8469"/>
+    </g>
+    <g font-family="Arial,sans-serif" font-weight="900" font-style="italic" font-size="44" fill="#061427" text-anchor="middle">
+      <path d="M232 113h108l-15 55H217Z" fill="#24f5c6"/>
+      <text x="278" y="156">S1</text>
+      <path d="M745 90h108l-15 55H730Z" fill="#76caff"/>
+      <text x="791" y="133">S2</text>
+      <path d="M474 202h108l-15 55H459Z" fill="#ff8469"/>
+      <text x="520" y="245">S3</text>
+    </g>
+    <g id="ghost" transform="translate(151 60)">
+      <path d="M-75-9h58v4Zm0 18h58V5Z" fill="#ff594a"/>
+      <path d="M-23-13h33l13 6V7l-13 6h-33Z" fill="#fffbed" stroke="#030b1a" stroke-width="3"/>
+      <path d="M-15-9h5V9h-5zM4-7l8-2V9L4 7Z" fill="#092139"/>
+      <path d="M-24-11h5v7h-5zm0 15h5v7h-5z" fill="#ff493a"/>
+    </g>
+  </g>
+</svg>

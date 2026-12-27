@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>Netlify</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <g fill="#39edda">
+      <path d="M22 2h4v11h-4zM2 22h11v4H2zm33 0h11v4H35zM22 35h4v11h-4zM6 9l3-3 9 9-3 3zm24 24 3-3 9 9-3 3zM6 39l9-9 3 3-9 9z"/>
+      <path d="M16 31V17h5v2c5-5 11-2 11 4v8h-5v-7q0-6-6-2v9Z"/>
+    </g>
+  </g>
+</svg>

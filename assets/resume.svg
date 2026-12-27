@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="42" viewBox="0 0 148 42">
+  <title>Résumé</title>
+  <path d="M10 1H147V31L137 41H1V10Z" fill="#091629" stroke="#375375"/>
+  <g transform="translate(26 9)" color="#2af6c6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+    <path d="M5 3h9l5 5v13H5zM14 3v6h5m-10 4h6m-6 4h4"/>
+    <text x="33" y="18" stroke="none" fill="#f8f8ed" font-family="Arial, sans-serif" font-weight="bold" font-size="17">Résumé</text>
+  </g>
+</svg>

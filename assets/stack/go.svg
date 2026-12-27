@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>Go</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <g transform="skewX(-9) translate(4 0)" fill="#42d3ef">
+      <path d="M0 17h9l-2 2H0zm1 5h5v2H1zm-2 5h5v2h-5zm29-7h-7c-4-5-11 1-9 7q3 6 9 0h-5l1-5h12c0 9-7 15-16 12C1 29 7 12 19 12q7 0 9 8Z"/>
+      <ellipse cx="38" cy="23.5" rx="8" ry="8.5" fill="none" stroke="#42d3ef" stroke-width="6"/>
+    </g>
+  </g>
+</svg>

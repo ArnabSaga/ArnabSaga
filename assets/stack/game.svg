@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="62" viewBox="0 0 178 62">
+  <title>Game</title>
+  <path d="M10 2h156v48l-10 10H0V12Z" fill="#09172a"/>
+  <path d="M0 12 10 2h9L0 21Zm0 14 8-8v42H0Z" fill="#ffd275"/>
+  <text x="20" y="40" fill="#fffbed" font-family="Arial,sans-serif" font-weight="bold" font-size="27">Game</text>
+  <path d="M151 60h-10l18-18h7v3Z" fill="#ffd275" opacity=".68"/>
+</svg>

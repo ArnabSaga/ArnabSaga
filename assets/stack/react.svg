@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>React</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <g fill="none" stroke="#61dafb" stroke-width="2.3">
+      <ellipse cx="24" cy="24" rx="22" ry="8.5" transform="rotate(0 24 24)"/>
+      <ellipse cx="24" cy="24" rx="22" ry="8.5" transform="rotate(60 24 24)"/>
+      <ellipse cx="24" cy="24" rx="22" ry="8.5" transform="rotate(120 24 24)"/>
+    </g>
+    <circle cx="24" cy="24" r="4" fill="#61dafb"/>
+  </g>
+</svg>

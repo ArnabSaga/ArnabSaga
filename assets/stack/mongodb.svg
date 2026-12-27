@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>MongoDB</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <path fill="#45bf64" d="M24 1c2 8 13 10 11 24q-1 10-11 17-10-6-11-17C11 12 22 8 24 1Z"/>
+    <path fill="#128854" d="M24 1v41q-10-6-11-17C11 12 22 8 24 1Z"/>
+    <path d="M24 14 22 38l2 9 2-1-1-8Z" fill="#b0dfa9"/>
+  </g>
+</svg>

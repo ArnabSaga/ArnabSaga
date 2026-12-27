@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>REST</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <g fill="none" stroke="#65e5ec" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 15 3 24l9 9m24-18 9 9-9 9M15 9h17l-5-5m6 35H16l5 5m6-28-6 16"/>
+    </g>
+  </g>
+</svg>

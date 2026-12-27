@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>GSAP</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <g fill="#b4fa26" transform="skewX(-9) translate(4 0)">
+      <path d="M42 16H30c0-5-8-4-10 2-5 12-1 18 6 13l1-3h-6l2-9h20l-6 23h-9v-4C14 49 1 39 7 20 10 9 18 4 29 4c8 0 14 4 13 12Z"/>
+      <path d="M1 12h7l-2 3H0zm-1 6h5l-1 3h-5Z"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>TypeScript</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <rect x="4" y="4" width="40" height="40" rx="4" fill="#3178c6"/>
+    <path fill="#fff" d="M10 20h15v4h-5.5v16H15V24h-5zm29 5c-4-3-8-2-8 0 0 3 10 2 10 9 0 6-8 8-15 5v-5c4 3 10 4 10 1 0-4-10-2-10-10 0-5 7-7 13-4Z"/>
+  </g>
+</svg>

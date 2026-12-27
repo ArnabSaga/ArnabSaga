@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="304" viewBox="0 0 980 304">
+  <title>Operix • From a review to a completed task</title>
+  <desc>Illustrated approval flow. The reviewer selects Approve. Save Review changes to Saving while the API records the review. The task is then marked completed.</desc>
+  <defs>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M0 0H25V25" fill="none" stroke="#16314a" stroke-width="1.5"/>
+    </pattern>
+    <linearGradient id="night" x2="1" y2=".5">
+      <stop stop-color="#0c3145"/><stop offset=".55" stop-color="#061329"/><stop offset="1" stop-color="#0f2b41"/>
+    </linearGradient>
+    <style>
+      text { font: bold 26px Arial, sans-serif; fill: #edf7ff }
+      .mono { font: bold 24px 'Consolas', 'Liberation Mono', monospace }
+      .mint { fill: #27f4c4 }
+      .blue { fill: #85d3ff }
+      .dim { fill: #a2bcd6 }
+      .ink { fill: #06172c }
+      .hide { opacity: 0 }
+      .compact { display: none }
+      @media (max-width: 640px) {
+        .wide { display: none }
+        .compact { display: inline }
+        text, .mono { font-size: 34px }
+      }
+      @keyframes click {
+        0%, 5% { transform: translate(326px,244px); opacity: 0 }
+        13%, 20% { transform: translate(255px,202px); opacity: 1 }
+        23%, 100% { transform: translate(255px,202px); opacity: 0 }
+      }
+      @keyframes save { 0%, 19%, 96%, 100% { opacity: 1 } 20%, 95% { opacity: 0 } }
+      @keyframes pending { 0%, 19%, 62%, 100% { opacity: 0 } 20%, 61% { opacity: 1 } }
+      @keyframes done { 0%, 61%, 96%, 100% { opacity: 0 } 62%, 95% { opacity: 1 } }
+      @keyframes commit { 0%, 42%, 96%, 100% { opacity: 0 } 43%, 95% { opacity: 1 } }
+      @keyframes request {
+        0%, 20% { transform: translateX(0); opacity: 0 }
+        21%, 34% { opacity: 1 }
+        35%, 100% { transform: translateX(137px); opacity: 0 }
+      }
+      @keyframes response {
+        0%, 44% { transform: translateX(137px); opacity: 0 }
+        45%, 60% { opacity: 1 }
+        61%, 100% { transform: translateX(0); opacity: 0 }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .cursor { animation: click 9s ease-in-out infinite }
+        .save { animation: save 9s linear infinite }
+        .pending { animation: pending 9s linear infinite }
+        .done { animation: done 9s linear infinite }
+        .commit { animation: commit 9s linear infinite }
+        .request { animation: request 9s linear infinite }
+        .response { animation: response 9s linear infinite }
+      }
+    </style>
+  </defs>
+  <rect width="980" height="304" rx="16" fill="url(#night)"/>
+  <rect width="980" height="304" rx="16" fill="url(#grid)"/>
+  <!-- Request and response between the browser and the service. -->
+  <g fill="none" stroke-width="3">
+    <path d="M372 120h137M372 184h137" stroke="#6086a5" stroke-dasharray="6 7"/>
+    <path d="m478 109 11 11-11 11" stroke="#24f5c6"/>
+    <path d="m400 173-11 11 11 11" stroke="#7ecbff"/>
+  </g>
+  <circle class="hide request mint" cx="372" cy="120" r="8"/>
+  <circle class="hide response blue" cx="372" cy="184" r="8"/>
+  <g transform="translate(27 26)">
+    <rect width="345" height="252" rx="14" fill="#f0f7ff"/>
+    <path fill="#162e49" d="M0 14Q0 0 14 0H331Q345 0 345 14V55H0Z"/>
+    <circle cx="24" cy="27" r="6" fill="#ff8264"/>
+    <circle cx="44" cy="27" r="6" fill="#ffce78"/>
+    <circle cx="64" cy="27" r="6" fill="#22f4c5"/>
+    <text x="98" y="36" class="mono">Operix</text>
+    <text x="24" y="101" class="ink" style="font-size:34px">Task review</text>
+    <circle cx="37" cy="135" r="12" fill="none" stroke="#036154" stroke-width="3"/>
+    <circle cx="37" cy="135" r="7" fill="#036154"/>
+    <text x="61" y="143" class="ink">Approve</text>
+    <g class="save">
+      <rect x="24" y="169" width="297" height="59" rx="9" class="mint"/>
+      <text x="172" y="207" text-anchor="middle" class="ink">Save Review</text>
+    </g>
+    <g class="hide pending">
+      <rect x="24" y="169" width="297" height="59" rx="9" fill="#cfe0ef"/>
+      <text x="172" y="207" text-anchor="middle" class="ink">Saving…</text>
+    </g>
+    <g class="hide done">
+      <rect x="24" y="169" width="297" height="59" rx="9" fill="#006459"/>
+      <path d="m67 199 8 8 15-18" fill="none" stroke="#fff" stroke-width="4"/>
+      <text x="106" y="207">Completed</text>
+    </g>
+    <path class="hide cursor" d="M0 0 5 39 15 29 24 44 33 39 24 24 39 21Z" stroke="#fff" stroke-width="3" fill="#081528"/>
+  </g>
+  <g transform="translate(509 26)">
+    <rect width="444" height="252" rx="14" fill="#061124" stroke="#395d7d" stroke-width="2"/>
+    <path d="M0 55h444M24 167h396" stroke="#2a4461" stroke-width="2"/>
+    <path d="m24 17 11 10-11 10m17 0h16" fill="none" stroke="#27f4c4" stroke-width="4"/>
+    <text x="74" y="36" class="mono">Review API</text>
+    <text x="23" y="97" class="mono mint">POST</text>
+    <text x="94" y="97" class="mono wide" textLength="323" lengthAdjust="spacingAndGlyphs">/submissions/:id/reviews</text>
+    <text x="130" y="97" class="mono compact">review</text>
+    <text x="23" y="140" class="mono dim">action</text>
+    <text x="166" y="140" class="mono blue">"APPROVE"</text>
+    <text x="23" y="219" class="mono dim">task</text>
+    <text x="150" y="219" class="mono" style="fill:#ffb58c">SUBMITTED</text>
+    <g class="commit">
+      <rect x="140" y="182" width="279" height="54" fill="#061124"/>
+      <text x="150" y="219" class="mono mint">COMPLETED</text>
+      <path d="m377 209 8 9 17-20" stroke="#27f4c4" fill="none" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

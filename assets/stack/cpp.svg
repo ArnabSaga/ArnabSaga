@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="74" height="62" viewBox="0 0 74 62">
+  <title>C++</title>
+  <path d="M16 2h51v49l-9 9H7V11Z" fill="#09172a" stroke="#2e4864" stroke-width="1.5"/>
+  <g transform="translate(13 7)">
+    <path d="M24 1 44 13v22L24 47 4 35V13Z" fill="#68ace3"/>
+    <path d="M4 35 44 13v22L24 47Z" fill="#075898"/>
+    <path d="M32 17a12 12 0 1 0 0 14" stroke="white" stroke-width="6.5" fill="none"/>
+    <path d="M28 24h7m-3.5-3.5v7M36 24h7m-3.5-3.5v7" stroke="white" stroke-width="2"/>
+  </g>
+</svg>
